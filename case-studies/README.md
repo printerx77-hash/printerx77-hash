@@ -1,5 +1,15 @@
 # Selected technology projects — December 2026
 
+## KRONOS | executive AI orchestration and decision intelligence
+
+**Problem:** Coordinate multiple independent projects from a unified command channel, with controlled access to relevant information sources and specialist AI agents.
+
+**Approach:** A local-first executive command plane connects project state, context and task delegation (HANDSOFF), structured event transport (AA_BUS), local AI execution, an independent review function (THEMIS) and dashboard observability.
+
+**Status:** Repository evidence supports a local event-bus and delegation prototype plus a live-state UI. Full unattended multi-project orchestration remains in development.
+
+**Public architecture:** [KRONOS portfolio](https://github.com/printerx77-hash/KRONOS-portfolio) · [System communication](https://github.com/printerx77-hash/KRONOS-portfolio/blob/main/docs/communication.md).
+
 ## Avatar ALI | local-first research and workflow coordination
 
 **Problem:** Organize research, coordinate AI-assisted tasks and preserve evidence for human review.
