@@ -10,6 +10,7 @@ I come from an operations and business background. Over the past two years, I ha
 
 | Project | Focus | Current scope |
 | --- | --- | --- |
+| **[KRONOS](https://github.com/printerx77-hash/KRONOS-portfolio)** | Executive AI orchestration and decision intelligence | Unified command-plane architecture for multi-project coordination, event-driven agent handoff, authorized data sources and independent validation; prototype-stage. |
 | **Avatar ALI** | AI-assisted research, knowledge management and decision support | Local-first prototypes integrating agent coordination, evidence tracking, validation and a dashboard. |
 | **KADRIVA** | AI-assisted video production | In-development studio concept covering screenplay, editing, subtitles, audio, rendering and quality control. |
 | **AI Proof** | Local AI experimentation | Python and Ollama summarization prototype, reproducible scripts and evidence logging. |
@@ -20,6 +21,7 @@ I come from an operations and business background. Over the past two years, I ha
 
 ## Recent development focus — December 2026
 
+- **KRONOS:** Executive AI Decision Team architecture linking multi-project priorities, shared context, HANDSOFF delegation, AA_BUS structured event transport, local model execution and human-governed validation. [Architecture and communication layers](https://github.com/printerx77-hash/KRONOS-portfolio).
 - **Avatar ALI:** dashboard integration, local AI workflows, agent handoff and evidence-based quality checks. Repository history records a December 19 UI acceptance-test milestone; broader deployment and integration work remains in development.
 - **KADRIVA:** modular production workflow design, render and export validation, and reusable quality-control components; full end-to-end production remains in development.
 - **Research and automation:** documenting experiments, keeping reproducible records, and using human review and verification before treating outputs as reliable.
