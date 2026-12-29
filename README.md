@@ -13,7 +13,6 @@ I come from an operations and business background. Over the past two years, I ha
 | **[KRONOS](https://github.com/printerx77-hash/KRONOS-portfolio)** | Executive AI orchestration and decision intelligence | Unified command-plane architecture for multi-project coordination, event-driven agent handoff, authorized data sources and independent validation; prototype-stage. |
 | **Avatar ALI** | AI-assisted research, knowledge management and decision support | Local-first prototypes integrating agent coordination, evidence tracking, validation and a dashboard. |
 | **KADRIVA** | AI-assisted video production | In-development studio concept covering screenplay, editing, subtitles, audio, rendering and quality control. |
-| **[WORLD TRADE](case-studies/world-trade.md)** | Global trade intelligence and economic decision support | Canada-focused trade research, comparative data analysis, bilateral balancing scenarios and interactive dashboard prototype. |
 | **AI Proof** | Local AI experimentation | Python and Ollama summarization prototype, reproducible scripts and evidence logging. |
 | **Decision Factory** | Structured decision support | Workflow design, competing hypotheses, evidence gates, scoring and Python tests. |
 | **Harvest Hub / Catalyst Compass** | Research organization and dashboards | React/TypeScript prototypes for information capture and review. |
