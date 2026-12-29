@@ -1,0 +1,1 @@
+This is a synthetic example for a local summarization workflow. A small operations team wants to organize status updates, verify records, prioritize work, preserve an audit trail, and review exceptions before processing. The team uses a local assistant to draft summaries. A human reviewer checks each result before it becomes part of the final report.
