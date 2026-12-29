@@ -16,6 +16,8 @@ I come from an operations and business background. Over the past two years, I ha
 | **Decision Factory** | Structured decision support | Workflow design, competing hypotheses, evidence gates, scoring and Python tests. |
 | **Harvest Hub / Catalyst Compass** | Research organization and dashboards | React/TypeScript prototypes for information capture and review. |
 
+**Portfolio:** [Project case studies](https://github.com/printerx77-hash/printerx77-hash/tree/main/case-studies) · [Local AI Proof code example](https://github.com/printerx77-hash/printerx77-hash/tree/main/examples/ai-proof)
+
 ## Recent development focus — December 2026
 
 - **Avatar ALI:** dashboard integration, local AI workflows, agent handoff and evidence-based quality checks. Repository history records a December 19 UI acceptance-test milestone; broader deployment and integration work remains in development.
@@ -28,6 +30,6 @@ I come from an operations and business background. Over the past two years, I ha
 - Practical development: Python, PowerShell, Git/GitHub, React, TypeScript, Vite
 - Knowledge and operations: workflow documentation, data analysis, research synthesis, testing and quality control
 
-The original development repositories are private. This profile is a curated project overview; it does not claim production readiness or release unfinished source code. Selected demos and sanitized examples are planned for this portfolio.
+The original development repositories are private. This profile is a curated project overview; it does not claim production readiness or release unfinished source code. The linked AI Proof example is a sanitized adaptation with a tested synthetic self-check; live model execution has not been validated for that public example.
 
 **Open to opportunities in technology-enabled operations, AI workflows, automation and data-driven decision support.**
