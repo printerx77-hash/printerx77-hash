@@ -1,16 +1,33 @@
-## Hi there 👋
+# Alex Yazici
 
-<!--
-**printerx77-hash/printerx77-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI-assisted technology projects · Operations · Data analytics · Automation**
 
-Here are some ideas to get you started:
+Surrey, British Columbia, Canada | [LinkedIn](https://www.linkedin.com/in/yazici/) | [Avatar ALI](https://avatarali.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I come from an operations and business background. Over the past two years, I have dedicated my time to hands-on AI learning and independent technology projects. I enjoy turning complex problems into structured workflows, testing ideas, and improving the way people work with technology. I am now looking to contribute to a technology-focused team in Canada.
+
+## Selected projects
+
+| Project | Focus | Current scope |
+| --- | --- | --- |
+| **Avatar ALI** | AI-assisted research, knowledge management and decision support | Local-first prototypes integrating agent coordination, evidence tracking, validation and a dashboard. |
+| **KADRIVA** | AI-assisted video production | In-development studio concept covering screenplay, editing, subtitles, audio, rendering and quality control. |
+| **AI Proof** | Local AI experimentation | Python and Ollama summarization prototype, reproducible scripts and evidence logging. |
+| **Decision Factory** | Structured decision support | Workflow design, competing hypotheses, evidence gates, scoring and Python tests. |
+| **Harvest Hub / Catalyst Compass** | Research organization and dashboards | React/TypeScript prototypes for information capture and review. |
+
+## Recent development focus — December 2026
+
+- **Avatar ALI:** dashboard integration, local AI workflows, agent handoff and evidence-based quality checks. Repository history records a December 19 UI acceptance-test milestone; broader deployment and integration work remains in development.
+- **KADRIVA:** modular production workflow design, render and export validation, and reusable quality-control components; full end-to-end production remains in development.
+- **Research and automation:** documenting experiments, keeping reproducible records, and using human review and verification before treating outputs as reliable.
+
+## Tools and methods
+
+- AI-assisted development and research: ChatGPT, Claude, Gemini, GitHub Copilot, local models through Ollama
+- Practical development: Python, PowerShell, Git/GitHub, React, TypeScript, Vite
+- Knowledge and operations: workflow documentation, data analysis, research synthesis, testing and quality control
+
+The original development repositories are private. This profile is a curated project overview; it does not claim production readiness or release unfinished source code. Selected demos and sanitized examples are planned for this portfolio.
+
+**Open to opportunities in technology-enabled operations, AI workflows, automation and data-driven decision support.**
