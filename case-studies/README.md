@@ -30,10 +30,6 @@
 
 **What this demonstrates:** Project planning, integration design, quality control and AI-assisted creative workflows.
 
-## WORLD TRADE | global trade intelligence and economic decision support
-
-Canada-focused research prototype combining trade-balance analysis, bilateral trade scenarios and an interactive dashboard. [Read the project case study](world-trade.md).
-
 ## AI Proof | local AI and reproducible experiments
 
 A public adaptation of the original local summarization prototype is available [here](../examples/ai-proof/README.md). It demonstrates format validation, hashes and a synthetic self-test without exposing private documents.
